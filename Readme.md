@@ -101,10 +101,11 @@ As cool as agents are, they aren't perfect. Because they run in loops, they can 
 
 If you're just starting your Agentic journey, check out these resources:
 
-[1] [DeepLearning.AI: AI Agents in LangChain](https://www.deeplearning.ai/)  
-[2] [The Rise of AI Agents - OpenAI Blog](https://openai.com/blog)  
-[3] [AutoGPT: An Autonomous GPT-4 Experiment](https://github.com/Significant-Gravitas/Auto-GPT)  
-[4] [Introduction to Agentic Workflows by Andrew Ng](https://www.youtube.com/)
+[1] [Google: 5-Day AI Agents Intensive Course](https://cloud.google.com/blog/topics/training-certifications/google-cloud-ai-agents-intensive)  
+[2] [Hugging Face: AI Agents Course](https://huggingface.co/learn/agents-course/)  
+[3] [DeepLearning.AI: Multi-AI Agent Systems with CrewAI](https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/)  
+[4] [OpenAI: A Practical Guide to Building Agents](https://platform.openai.com/docs/guides/agents)  
+[5] [Microsoft: AI Agents for Beginners (GitHub)](https://github.com/microsoft/ai-agents-for-beginners)
 
 ---
 **About the Author**  
