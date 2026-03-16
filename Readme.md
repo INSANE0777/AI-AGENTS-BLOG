@@ -23,7 +23,7 @@ AI Agents have moved past the "type and wait" era. They are being integrated int
 *   **Memory Management** (Remembering your preferences across different sessions).
 *   **Multi-Agent Collaboration** (One agent writes the code, another reviews it, a third deploys it).
 
-![Bot vs Agent Comparison](file:///a:/blog/BOT%20VS%20AGENT.png)
+![Bot vs Agent Comparison](./BOT%20VS%20AGENT.png)
 *Figure 1: Rigid scripting (Bot) vs. Flexible navigation (Agent).*
 
 ---
@@ -52,7 +52,7 @@ Agents don't just jump into tasks. They use **Decomposition** (breaking big goal
 ### 3. Tool Use (The Hands)
 This is the secret sauce. An agent is "blind and handless" until you give it tools. These are essentially sets of functions that the agent is allowed to call. For example, a "Search Tool" allows it to use Google, or a "Terminal Tool" allows it to run Python scripts.
 
-![AI Agent Architecture](file:///a:/blog/ARCHITECTURE.png)
+![AI Agent Architecture](./ARCHITECTURE.png)
 *Figure 2: A visual breakdown of how Agents process information and act.*
 
 ---
@@ -67,7 +67,7 @@ If we look at an AI Agent as a system, it follows a simple "loop" rather than a 
 4.  **Observation**: It reads the results.
 5.  **Iteration**: If it hasn't found the answer yet, it repeats the loop.
 
-![AI Agent Loop Diagram](file:///a:/blog/REACT%20ACT%20LOOP.png)
+![AI Agent Loop Diagram](./REACT%20ACT%20LOOP.png)
 *Figure 3: The continuous Reason-Act cycle that drives Agentic behavior.*
 
 This "Reason-Act" cycle (often called ReAct architecture) is what makes them feel so human. They don't just guess; they investigate.
@@ -85,7 +85,7 @@ These are "Lite" agents. They are great at one thing—like a "Gmail Agent" that
 ### 2. Autonomous Goal-Oriented Agents
 These are the powerhouses (like AutoGPT or BabyAGI). You give them a broad goal—"Start a newsletter about AI"—and they will spend hours researching, writing, and even setting up the website without you touching a key.
 
-![Multi-Agent Systems](file:///a:/blog/MULTI%20AGENT%20SWARMS.png)
+![Multi-Agent Systems](./MULTI%20AGENT%20SWARMS.png)
 *Figure 4: A team of specialized agents working together.*
 
 ### 3. Multi-Agent Systems (Swarms)
