@@ -1,5 +1,5 @@
 # AI Agents: A Beginner Guide
-**Muhammad Amaan**  
+**Afjal hussein**  
 *6 min read · Mar 16, 2026*
 
 ---
@@ -108,4 +108,4 @@ If you're just starting your Agentic journey, check out these resources:
 
 ---
 **About the Author**  
-Muhammad Amaan is an undergraduate AI student passionate about building autonomous systems and exploring the future of Generative AI.
+Afjal hussein is an undergraduate AI student passionate about building autonomous systems and exploring the future of Generative AI.
